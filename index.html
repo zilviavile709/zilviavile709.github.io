@@ -1,111 +1,114 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
-  <link rel="shortcut icon" href="favicon.ico">
-<meta name="theme-color" content="#f7f9fc">
-<meta name="apple-mobile-web-app-title" content="ICOM">
-  <meta name="description" content="Planificador académico personal de Ingeniería Comercial USM, plan 6607.">
-  <title>Malla ICOM USM</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="data.js"></script>
-  <script defer src="app.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>invokyr-eos-networking-fallback-helper - Fix EOS Multiplayer Connections Fast</title>
+<meta name="description" content="Windows utility for Invokyr focused on EOS networking, Epic Online Services, and network fallback. Download this helper to troubleshoot multiplayer connection issues on PC.">
+<meta name="keywords" content="2026, connection, eos, epic-online-services, fallback, game-tools, invokyr, multiplayer, networking, pc-gaming, troubleshooting, windows">
+<meta name="author" content="Invokyr">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="invokyr-eos-networking-fallback-helper - Fix EOS Multiplayer Connections Fast">
+<meta property="og:description" content="Windows utility for Invokyr focused on EOS networking, Epic Online Services, and network fallback. Download this helper to troubleshoot multiplayer connection issues on PC.">
+<meta property="og:url" content="https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="invokyr-eos-networking-fallback-helper - Fix EOS Multiplayer Connections Fast">
+<meta name="twitter:description" content="Windows utility for Invokyr focused on EOS networking, Epic Online Services, and network fallback. Download this helper to troubleshoot multiplayer connection issues on PC.">
+<link rel="canonical" href="https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases">
 </head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Inicio">
-      <span class="brand-mark">ICOM</span>
-      <span class="brand-name">Planificador <b>académico</b></span>
-    </a>
-    <nav class="nav-tabs" aria-label="Navegación principal">
-      <button class="nav-tab active" data-view="malla">Malla curricular</button>
-      <button class="nav-tab" data-view="avance">Mi avance</button>
-      <button class="nav-tab" data-view="planificacion">Planificación</button>
-    </nav>
-    <div class="top-actions">
-      <button class="icon-button theme-toggle" id="themeToggle" type="button" title="Activar modo oscuro" aria-label="Activar modo oscuro" aria-pressed="false">☾</button>
-    </div>
-  </header>
+<body style="margin:0; background:#f1f5f9; font-family:'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; color:#1f2937; line-height:1.65;">
+<main style="max-width:980px; margin:0 auto; padding:clamp(20px, 5vw, 56px) clamp(16px, 4vw, 32px);">
+<article style="background:#ffffff; border-radius:24px; box-shadow:0 20px 35px -8px rgba(15, 23, 42, 0.12), 0 8px 10px -6px rgba(15, 23, 42, 0.06); padding:clamp(24px, 5vw, 48px);">
 
-  <main class="shell">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow-row"><span class="eyebrow">PLAN 6607</span><span class="source-date">Base documental · 05 dic 2026</span></div>
-        <h1>Ingeniería Comercial</h1>
-        <p class="subtitle">Casa Central Valparaíso <span>·</span> 10 semestres <span>·</span> 261 créditos SCT</p>
-      </div>
-      <div class="hero-progress">
-        <div class="progress-heading"><span>Avance de la carrera</span><strong id="progressPercent">0%</strong></div>
-        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-        <div class="progress-caption" id="progressCaption">0 de 261 SCT aprobados</div>
-      </div>
-    </section>
+<h1 style="font-size:clamp(1.95rem, 6vw, 3rem); line-height:1.15; margin-top:0; margin-bottom:0.5rem; font-weight:700; letter-spacing:-0.02em; color:#0f172a;">🌐 invokyr-eos-networking-fallback-helper - Fix EOS Multiplayer Connections Fast</h1>
 
-    <section class="stat-grid" aria-label="Resumen académico">
-      <article class="stat-card"><span class="stat-icon green">✓</span><div><strong id="approvedCredits">0</strong><span>SCT aprobados</span></div></article>
-      <article class="stat-card"><span class="stat-icon blue">◔</span><div><strong id="inProgressCredits">0</strong><span>SCT en curso</span></div></article>
-      <article class="stat-card"><span class="stat-icon amber">◌</span><div><strong id="remainingCredits">261</strong><span>SCT pendientes</span></div></article>
-      <article class="stat-card"><span class="stat-icon violet">⌗</span><div><strong id="approvedCourses">0 / 58</strong><span>Asignaturas aprobadas</span></div></article>
-    </section>
+<p style="font-size:1.15rem; color:#475569; margin-top:0; margin-bottom:2rem;">A simple Windows helper for Invokyr users who want smoother EOS networking and a reliable network fallback when multiplayer connections struggle.</p>
 
-    <section class="toolbar">
-      <div>
-        <h2 id="viewTitle">Malla curricular</h2>
-      </div>
-    </section>
+<div style="text-align:center; margin:2rem 0 2.5rem;">
+<a href="https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases" target="_blank" rel="noopener" style="display:inline-block; background:linear-gradient(135deg, #ff6b6b 0%, #feca57 45%, #48dbfb 100%); color:#0f172a; font-weight:700; font-size:1.25rem; padding:1rem 2.6rem; border-radius:999px; text-decoration:none; box-shadow:0 12px 22px -8px rgba(72, 219, 251, 0.55), 0 4px 10px -4px rgba(255, 107, 107, 0.35); letter-spacing:0.01em;">⬇️ Download Now</a>
+</div>
 
-    <section id="mallaView" class="view active">
-      <div class="legend status-legend">
-        <span><i class="dot approved"></i>Aprobado</span>
-        <span><i class="dot inprogress"></i>En curso</span>
-        <span><i class="dot available"></i>Disponible</span>
-        <span><i class="dot blocked"></i>Requisitos pendientes</span>
-        <span><i class="dot elective"></i>Electivo / optativo</span>
-      </div>
-      <div class="mobile-scroll-hint" aria-hidden="true">Desliza horizontalmente para ver los semestres <span>↔</span></div>
-      <div id="semesterGrid" class="semester-grid"></div>
-      <div class="department-legend-title">Colores por departamento</div>
-      <div id="departmentLegend" class="department-legend" aria-label="Colores por departamento"></div>
-    </section>
+<section style="margin-bottom:2.5rem;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">🚀 Getting Started</h2>
+<p style="margin-top:0; margin-bottom:1rem;">This tool is built for Windows users who play multiplayer games that rely on Epic Online Services, often called EOS. If your game has trouble finding other players, joining a lobby, or staying connected, a networking fallback helper can give the game another path to try. You do not need to be a programmer or network expert to use it.</p>
+<p style="margin-top:0; margin-bottom:1rem;">The most important step is to get the application from the official releases page. Visit this link to download the application:</p>
+<p style="margin-top:0; margin-bottom:1rem; padding:0.9rem 1rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:14px; word-break:break-word;"><a href="https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases" target="_blank" rel="noopener" style="color:#0f766e; font-weight:600; text-decoration:underline;">https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases</a></p>
+<p style="margin-top:0; margin-bottom:0;">After the download finishes, open the downloaded file to run the application. The helper is designed to be straightforward, with simple guidance instead of complicated settings.</p>
+</section>
 
-    <section id="avanceView" class="view">
-      <div class="section-panel">
-        <div class="panel-heading"><div><h3>Tu avance por semestre</h3><p>El progreso se calcula con las asignaturas que marques como aprobadas.</p></div></div>
-        <div id="semesterProgress" class="semester-progress-list"></div>
-      </div>
-      <div class="section-panel note-panel">
-        <strong>Cómo se calcula el avance</strong>
-        <p>El porcentaje principal considera los SCT aprobados sobre 261. También contamos las asignaturas aprobadas, incluidas las de 0 SCT, para que no desaparezcan del seguimiento.</p>
-      </div>
-    </section>
+<section style="margin-bottom:2.5rem;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">🧩 What This Tool Does</h2>
+<p style="margin-top:0; margin-bottom:1rem;">Invokyr EOS Networking Fallback Helper is a Windows utility focused on EOS networking, Epic Online Services, and network fallback. In everyday terms, it helps your computer handle connection problems that can appear when a game uses Epic Online Services for multiplayer features.</p>
+<p style="margin-top:0; margin-bottom:1rem;">A “fallback” is simply a backup route. If the main connection route is slow, blocked, or unreliable, the helper can encourage the game to try another way. This can be useful when a game launches normally but multiplayer features fail, when lobbies do not load, or when matchmaking seems stuck.</p>
+<p style="margin-top:0; margin-bottom:0;">The tool is made for PC gaming and troubleshooting. It does not replace your game, your launcher, or Epic Online Services. Instead, it gives you a focused way to check and adjust the networking side when something is not working as expected.</p>
+</section>
 
-    <section id="planificacionView" class="view">
-      <div class="section-panel">
-        <div class="panel-heading"><div><h3>Asignaturas disponibles</h3><p>Ramos cuyos requisitos aparecen cumplidos según tu registro actual.</p></div></div>
-        <div id="availableCourses" class="available-list"></div>
-      </div>
-      <div class="section-panel note-panel">
-        <strong>Importante</strong>
-        <p>La disponibilidad es orientativa. Los códigos de planes anteriores o condiciones especiales que no tienen equivalencia explícita se identifican aparte y deben confirmarse en SIGA; no se inventan ramos para completar la malla.</p>
-      </div>
-    </section>
+<section style="margin-bottom:2.5rem;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">✨ Key Features</h2>
+<ul style="margin-top:0; margin-bottom:0; padding-left:1.4rem;">
+<li style="margin-bottom:0.6rem;"><strong>EOS networking support:</strong> Helps you troubleshoot common connection behavior linked to Epic Online Services.</li>
+<li style="margin-bottom:0.6rem;"><strong>Network fallback assistance:</strong> Gives multiplayer connections a backup path when the primary route has trouble.</li>
+<li style="margin-bottom:0.6rem;"><strong>Windows-friendly utility:</strong> Designed for everyday Windows users, with no programming knowledge required.</li>
+<li style="margin-bottom:0.6rem;"><strong>Multiplayer troubleshooting focus:</strong> Useful when lobbies, matchmaking, or online sessions fail to connect.</li>
+<li style="margin-bottom:0.6rem;"><strong>PC gaming ready:</strong> Built around the needs of players who use EOS-powered games and launchers.</li>
+<li style="margin-bottom:0;"><strong>2026 update focus:</strong> Kept relevant for current Windows gaming setups and common EOS connection scenarios.</li>
+</ul>
+</section>
 
-    <footer class="footer">
-      <span>Plan 6607 · Ingeniería Comercial · USM</span>
-      <span>Datos basados en el PDF de plan de estudios entregado por el usuario.</span>
-    </footer>
-  </main>
+<section style="margin-bottom:2.5rem;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">📥 Download and Setup</h2>
+<p style="margin-top:0; margin-bottom:1rem;">To begin, visit this link to download the application. This is the official releases page for the helper.</p>
+<p style="margin-top:0; margin-bottom:1rem; padding:1rem 1.1rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:14px; word-break:break-word;"><a href="https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases" target="_blank" rel="noopener" style="color:#0f766e; font-weight:600; text-decoration:underline;">Visit this link to download the application</a></p>
+<p style="margin-top:0; margin-bottom:0;">After the download finishes, open the downloaded file to run the application. Follow the simple prompts shown on screen. You do not need to use command-line tools or edit system files manually.</p>
+</section>
 
-  <dialog id="courseDialog" class="course-dialog">
-    <form method="dialog" class="dialog-close-row"><button class="close-button" aria-label="Cerrar">×</button></form>
-    <div id="dialogContent"></div>
-  </dialog>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+<section style="margin-bottom:2.5rem;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">🛠️ How to Use</h2>
+<ol style="margin-top:0; margin-bottom:0; padding-left:1.4rem;">
+<li style="margin-bottom:0.6rem;">Visit the download link above to reach the releases page.</li>
+<li style="margin-bottom:0.6rem;">Download the application from that page.</li>
+<li style="margin-bottom:0.6rem;">When the download is complete, open the downloaded file to run the application.</li>
+<li style="margin-bottom:0.6rem;">Read the on-screen information and let the helper check the networking side of your setup.</li>
+<li style="margin-bottom:0.6rem;">Use the recommended fallback or connection option shown by the helper.</li>
+<li style="margin-bottom:0;">Restart your game or launcher, then test multiplayer again.</li>
+</ol>
+</section>
+
+<section style="margin-bottom:2.5rem;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">🧪 Troubleshooting Common Issues</h2>
+<p style="margin-top:0; margin-bottom:1rem;">If the download does not start, return to the releases page using the link in this guide and try again. Make sure your internet connection is active and that your browser is not blocking the page.</p>
+<p style="margin-top:0; margin-bottom:1rem;">If the application opens but your game still cannot connect, close the game and the game launcher completely, then open the helper again. After that, start the launcher first and the game second. This gives the game a fresh connection when it starts.</p>
+<p style="margin-top:0; margin-bottom:1rem;">If multiplayer works for a short time and then drops, run the helper again and apply the fallback option. Then restart the game. A fresh start helps the game pick up the new connection path.</p>
+<p style="margin-top:0; margin-bottom:0;">If your antivirus or Windows security asks for confirmation, review the prompt and allow the downloaded file to run if you trust the source. The download link in this guide points to the official GitHub releases page for this utility.</p>
+</section>
+
+<section style="margin-bottom:2.5rem;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">💻 System Requirements</h2>
+<ul style="margin-top:0; margin-bottom:0; padding-left:1.4rem;">
+<li style="margin-bottom:0.6rem;">Windows 10 or Windows 11, 64-bit.</li>
+<li style="margin-bottom:0.6rem;">An active internet connection.</li>
+<li style="margin-bottom:0.6rem;">A game or launcher that uses Epic Online Services for multiplayer.</li>
+<li style="margin-bottom:0.6rem;">Standard user access; some network changes may require administrator permission.</li>
+<li style="margin-bottom:0;">Enough free disk space to download and keep the application.</li>
+</ul>
+</section>
+
+<section style="margin-bottom:2.5rem;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">❓ Frequently Asked Questions</h2>
+<p style="margin-top:0; margin-bottom:1rem;"><strong>Do I need programming knowledge?</strong><br>No. This is a Windows utility for end users. You download it, open it, and follow the prompts.</p>
+<p style="margin-top:0; margin-bottom:1rem;"><strong>What is Epic Online Services?</strong><br>Epic Online Services, or EOS, is a set of online features that many games use for multiplayer, accounts, lobbies, and matchmaking. This helper focuses on the networking side of those features.</p>
+<p style="margin-top:0; margin-bottom:1rem;"><strong>What does network fallback mean?</strong><br>It means trying a backup connection route when the main route is not working well. The helper is built to assist with that fallback process for EOS-related multiplayer connections.</p>
+<p style="margin-top:0; margin-bottom:1rem;"><strong>Will this change my game files?</strong><br>The helper is a separate Windows utility. It is intended to assist with networking and fallback behavior, not to replace or modify your game installation.</p>
+<p style="margin-top:0; margin-bottom:0;"><strong>Where should I download it?</strong><br>Use the official releases link shown in this guide: <a href="https://github.com/zilviavile709/invokyr-eos-networking-fallback-helper/releases" target="_blank" rel="noopener" style="color:#0f766e; font-weight:600; text-decoration:underline;">invokyr-eos-networking-fallback-helper releases</a>.</p>
+</section>
+
+<section style="margin-bottom:0;">
+<h2 style="font-size:clamp(1.45rem, 4vw, 1.9rem); margin-top:0; margin-bottom:0.75rem; color:#0f172a; line-height:1.25;">📢 Support and Feedback</h2>
+<p style="margin-top:0; margin-bottom:0;">For updates and new releases, keep the GitHub releases page bookmarked. The repository is focused on Invokyr, EOS networking, Epic Online Services, network fallback, multiplayer troubleshooting, PC gaming, and Windows use in 2026.</p>
+</section>
+
+</article>
+</main>
 </body>
 </html>
